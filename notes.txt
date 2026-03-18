@@ -1,3 +1,5 @@
+//First Commit starts here
+
 Goal: Get comfortable with local repos, staging, commits, and GitHub push/pull.
 
 Exercise A: Local “notes” repo
@@ -9,6 +11,7 @@ Create notes.txt with 3–4 bullet points about what you learned in the tutorial
 
 git status, git add notes.txt, git commit -m "Add initial notes".
 
+// Secondcommit starts from here
 Make 3–4 more changes:
 
 Edit notes.txt, run git diff before staging.
@@ -18,3 +21,20 @@ git add ., git commit -m "Update notes about staging"
 Repeat with different messages (aim for at least 5 commits total).
 
 Focus commands: git init, status, add, diff, commit, log.
+
+// Third commit starts from here
+
+Exercise B: Connect to GitHub
+Create an empty repo on GitHub: git-practice-notes.
+
+In your local folder:
+
+git remote add origin <repo-url>
+
+git branch -M main
+
+git push -u origin main
+
+Edit notes.txt, commit, then git push.
+
+Focus commands: remote add, push, pull.
