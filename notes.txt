@@ -1,0 +1,10 @@
+Goal: Get comfortable with local repos, staging, commits, and GitHub push/pull.
+
+Exercise A: Local “notes” repo
+Create a folder git-practice-notes, then:
+
+git init
+
+Create notes.txt with 3–4 bullet points about what you learned in the tutorial.
+
+git status, git add notes.txt, git commit -m "Add initial notes".
